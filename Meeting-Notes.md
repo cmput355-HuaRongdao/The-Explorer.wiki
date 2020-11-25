@@ -1,5 +1,5 @@
-This page will keep track of our team meeting notes throughout the project
-We hold meetings every Tuesday
+* This page will keep track of our team meeting notes throughout the project
+* We hold meetings every Tuesday
 
 ### Nove 22,2020(Last meeting)
 * connecting player and solver is done
