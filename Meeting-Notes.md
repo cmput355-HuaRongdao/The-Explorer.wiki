@@ -53,7 +53,8 @@ discuss player
 
 ### Sep 20, 2020
 *  Talk about issues we could have:
-*    Algorithm: bfs(iterative)---Meilin,Rain
+*    Algorithm: 
+                bfs(iterative)---Meilin,Rain
 *               dfs(dijsktra)---Meilin,Shway
 *               A*---Qi,Shway
 *               RL(not sure if we need to conclude)---Shway
