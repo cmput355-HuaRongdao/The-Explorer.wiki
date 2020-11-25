@@ -65,6 +65,6 @@ discuss player
 * 1.Talk about the general idea of the game.
 * 2.Start think about the issues.
 * 3.Shway created a basic template for the game, might be changed later on.
-* Meeting total time: 34min
+
 
 
