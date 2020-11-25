@@ -2,10 +2,10 @@ This page will keep track of our team meeting notes throughout the project
 We hold meetings every Tuesday
 
 ### Nove 22,2020(Last meeting)
-   connecting player and solver is done
-   player is done
-   bugs are solved
-   project is done
+   connecting player and solver is done/
+   player is done/
+   bugs are solved/
+   project is done/
 
 ### Nov 15,2020
    displaying solver is almost done
